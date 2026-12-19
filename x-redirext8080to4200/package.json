@@ -1,0 +1,8 @@
+{
+  "name": "redirect-8080-to-4200",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
